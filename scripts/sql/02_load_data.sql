@@ -2,7 +2,7 @@
 -- 02_load_data.sql
 -- Load csv data into tables in Oracle
 
--- To run this file, connect to sqlcl: @data/sql/02_load_data.sql
+-- To run this file, connect to sqlcl: @cgp/scripts/sql/02_load_data.sql
 
 LOAD cgp_trees /home/s2975916/cgp/data/processed/trees_processed.csv;
 

@@ -3,26 +3,18 @@
 -- 01_create_tables.sql
 -- Create tables in Oracle: all tables start with CGP
 
--- To run this file, connect to sqlcl: @data/sql/01_create_tables.sql
+-- To run this file, connect to sqlcl: @cgp/scripts/sql/01_create_tables.sql
 -- To list all your Oracle tables: SELECT * FROM tab;
 -- To delete tables: DROP TABLE table_name;
 
 CREATE TABLE cgp_trees (
-    X NUMBER,
-    Y NUMBER,
+    FID NUMBER,
     OBJECTID NUMBER,
-    PrimaryKey VARCHAR2(255) PRIMARY KEY,
-    LocationOrTagNo VARCHAR2(255),
-    Ward VARCHAR2(255),
-    Site VARCHAR2(255), 
-    LatinName VARCHAR2(255),
-    CommonName VARCHAR2(255),
-    Owner VARCHAR2(255),
-    NTRef VARCHAR2(255),
-    Height VARCHAR2(255),
-    Spread VARCHAR2(255),
-    AgeGroup VARCHAR2(255),
-    DiameterAtBreastHeight VARCHAR2(255),
+    Ward VARCHAR2(255), 
+    SpeciesCommon VARCHAR2(255),
+    GenusName VARCHAR2(255),
+    FamilyName VARCHAR2(255),
+    Foliage VARCHAR2(255),
     Easting NUMBER,
     Northing NUMBER);
 
@@ -61,7 +53,7 @@ CREATE TABLE cgp_sensor_sites (
     tube_height_m NUMBER);
 
 CREATE TABLE cgp_no2 (
-    site_id_and_name VARCHAR2(255),
+    site_id VARCHAR2(255),
     easting NUMBER,
     northing NUMBER,
     site_type VARCHAR2(255),
