@@ -29,7 +29,7 @@ Geospatial data
 * Edinburgh city centre
 
 ##
-Website: https://www.geos.ed.ac.uk/~s2975916/cgp-website/explore.html
+Website: https://www.geos.ed.ac.uk/~s2975916/explore.html
 
 ## Team Members
 * Haoxuan Zhao
