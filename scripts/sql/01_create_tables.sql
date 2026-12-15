@@ -9,7 +9,7 @@
 
 CREATE TABLE cgp_trees (
     FID NUMBER,
-    OBJECTID NUMBER,
+    OBJECTID NUMBER PRIMARY KEY,
     Ward VARCHAR2(255), 
     SpeciesCommon VARCHAR2(255),
     GenusName VARCHAR2(255),
@@ -20,27 +20,29 @@ CREATE TABLE cgp_trees (
 
 
 CREATE TABLE cgp_traffic (
-    count_point_id VARCHAR(255),
-    road_name VARCHAR2(255),
-    road_type VARCHAR2(255),
-    start_junction_road_name VARCHAR2(255),
-    end_junction_road_name VARCHAR2(255),
-    easting NUMBER,
-    northing NUMBER,
-    latitude NUMBER,
-    longitude NUMBER,
-    link_length_km NUMBER,
-    year_2021 NUMBER,
-    year_2022 NUMBER,
-    year_2023 NUMBER,
-    year_2024 NUMBER,
-    year_2025 NUMBER);
+    identifier VARCHAR2(255) PRIMARY KEY,
+    class VARCHAR2(100),
+    roadNumber VARCHAR2(100),
+    name1 VARCHAR2(255),
+    length NUMBER,
+    startNode VARCHAR2(255),
+    endNode VARCHAR2(255),
+    count_id VARCHAR2(255),
+    aadf_21 NUMBER,
+    aadf_22 NUMBER,
+    aadf_23 NUMBER,
+    aadf_24 NUMBER,
+    aadf_25 NUMBER,
+    assignment_distance NUMBER,
+    snap_distance NUMBER,
+    method VARCHAR2(100),
+    geometry_wkt CLOB
+);
 
-
--- AIR POLLUTION TABLES (A2, A4, A6)
+-- AIR POLLUTION TABLES (A2, A4)
 
 CREATE TABLE cgp_sensor_sites (
-    site_id VARCHAR2(100),
+    site_id VARCHAR2(100) PRIMARY KEY,
     site_name VARCHAR2(100),
     site_type VARCHAR2(100),
     easting NUMBER,
@@ -53,7 +55,7 @@ CREATE TABLE cgp_sensor_sites (
     tube_height_m NUMBER);
 
 CREATE TABLE cgp_no2 (
-    site_id VARCHAR2(255),
+    site_id VARCHAR2(255) PRIMARY KEY,
     easting NUMBER,
     northing NUMBER,
     site_type VARCHAR2(255),
@@ -66,7 +68,7 @@ CREATE TABLE cgp_no2 (
     year_2024 NUMBER);
 
 CREATE TABLE cgp_no2_sensors (
-    site_id VARCHAR2(100),
+    site_id VARCHAR2(100) PRIMARY KEY,
     site_name VARCHAR2(100),
     site_type VARCHAR2(100),
     easting NUMBER,
