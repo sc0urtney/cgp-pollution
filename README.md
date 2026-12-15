@@ -1,47 +1,35 @@
 # Capital Greenspace Project: Air Pollution
 
-## Project Overview
-This study will  examine the relationship between greenspace characteristics and NO₂ concentrations in Edinburgh, with the aim of informing targeted greening policies in socially deprived communities. Our guiding research question is:  
-
-How do greenspace characteristics influence NO₂ concentrations at monitoring sites across Edinburgh when controlling for traffic intensity?  
-
-
  ## Folder Structure
  ```text
-project/
+cgp-pollution/
 ├── data/
 │   ├── raw/
 │   └── processed/
+│   └── web/
 ├── scripts/
 │   ├── python/
 │   └── sql/
-├── outputs/
-│   ├── figures/
-│   └── maps/
-├── the-website
-    ├── index.html
-    └── 
 ├── README.md
 ```
 
 ## Data Sources
+NO2 Pollution - Council Sensor data
+
 Greenspace
-* Satellite imagery
-* OS Open Greenspaces
-* Council Tree
+* Satellite imagery (in drive)
+* Council Trees
 
-Air Pollution
-* Council Sensor data
-
-Road
+Traffic
 * OS Open Roads
 * Department for Transportation road traffic statistics
 
 Geospatial data
 * Edinburgh boundary
+* Edinburgh city centre
 
 ##
-Website: https://www.geos.ed.ac.uk/~s2975916/cgp-website/index.html
+Website: https://www.geos.ed.ac.uk/~s2975916/cgp-website/explore.html
 
 ## Team Members
 * Haoxuan Zhao
